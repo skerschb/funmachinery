@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wordle+</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>WORDLE<span class="plus">+</span></h1>
+    <p class="tagline">Confirmed letters auto-fill down every row.</p>
+  </header>
+
+  <section class="config" id="config">
+    <label>
+      Word length
+      <select id="lengthSelect">
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5" selected>5</option>
+        <option value="6">6</option>
+      </select>
+    </label>
+    <label>
+      Tries
+      <select id="triesSelect">
+        <option>1</option><option>2</option><option>3</option><option>4</option>
+        <option>5</option><option selected>6</option><option>7</option>
+        <option>8</option><option>9</option><option>10</option>
+      </select>
+    </label>
+    <label class="check">
+      <input type="checkbox" id="dictOnly" checked>
+      Dictionary words only
+    </label>
+    <label class="check">
+      <input type="checkbox" id="voiceHelp" checked>
+      🔊 Voice help
+    </label>
+    <button id="newGame">New Game</button>
+  </section>
+
+  <div id="message" class="message" aria-live="polite"></div>
+
+  <main>
+    <div id="board" class="board"></div>
+  </main>
+
+  <div id="keyboard" class="keyboard"></div>
+
+  <script src="words.js"></script>
+  <script src="dictionary.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
